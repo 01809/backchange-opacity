@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+      body{
+         background-image: linear-gradient(to left, rgba(104, 102, 102, 0.5),rgba(241, 241, 241, 0.836),rgb(216, 212, 212)) ;
+     max-width: 78vw;
+
+    }
+   
+ 
+  
+  .card{
+    height: 50%;
+    border: 1px solid rgba(128, 128, 128, 0.438);
+    width: 90px;
+    background-color: rgba(255, 255, 255, 0.733);
+    position: absolute;
+    margin-top: 55%;
+    margin-left: -80%
+  }
+
+
+    .container{
+        margin-top: 20px;
+        justify-content: center;
+        align-items: center;
+        padding: min(50%, 10%, );
+    }
+
+    input[type="radio"]{
+   border: 1px solid red;
+     
+        margin-left: 70%;
+        position: relative;
+        display: flex;
+    }
+    aside{
+        background-color: rgba(226, 232, 238, 0.473);
+        margin-top: 30%;
+        margin-left: -10%;
+        height: 340px;
+        width: 130px;
+        border: 2px solid rgb(180, 180, 180);
+        padding: 60px ;
+        align-content: center;
+        border-radius: 20px;
+        
+    }
+
+    .card{
+        height: 200px;
+        margin-top: -80px;
+        margin-left: -8px;
+        border: 2px solid gray;
+        width: 108%;
+        background-color: rgb(243, 240, 240);
+      
+    }
+
+   .input-container input#radio1:checked ~  aside .card{
+    background-color: blue;
+   }
+
+    .input-container{
+   
+        padding: 30px;
+    position: relative;
+       display: grid;
+       gap: 120px;
+       margin-top: 15%;
+       max-height: 7px;
+       max-width: 39px;
+       margin-left: 20%;
+    }
+</style>
+</head>
+<body>
+
+   
+   <div class="container">
+  <div class="input-container">
+    <input type="radio" id="radio1" name="seletor">
+    <input type="radio" id="radio2" name="seletor">
+    <input type="radio" id="radio3" name="seletor">
+
+    <aside>
+      <div class="card"></div>
+      
+    </aside>
+  </div>
+</div>
+
+
+
+</body>
+</html>

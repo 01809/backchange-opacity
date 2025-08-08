@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <style>
+ 
+ :root{
+    --borderideal--: rgba(54, 53, 53, 0.5),rgba(241, 241, 241, 0.836),rgb(216, 212, 212);
+ }
+      body{
+         background-image: linear-gradient(to left, rgba(54, 53, 53, 0.5),rgba(241, 241, 241, 0.836),rgb(216, 212, 212)) ;
+     max-width: 78vw;
+
+    }
+
+
+
+    .input-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+   perspective: 900px;
+      gap: 10px;
+      margin-top: 10%;
+      margin-left: 60%
+    }
+
+    .card {
+        transform-style: preserve-3d;
+      width: 280px;
+      height: 390px;
+      padding: 10px;
+     background-image: linear-gradient(to top, rgb(104, 99, 99),rgba(121, 115, 115, 0.788),rgba(223, 212, 212, 0.726),rgba(94, 92, 92, 0.521),rgba(36, 34, 34, 0.24),rgba(75, 72, 72, 0.932));
+     border: 1px solid rgba(88, 85, 85, 0.096);
+  border-left: 1px solid gray;
+    
+     border-left: 1px solid #eee9e92f;
+     box-shadow: 10px 10px 170px 50px;
+      border-bottom-left-radius: 150px;
+      border-bottom-right-radius: 50%;
+      border-top-left-radius: 30%;
+      border-top-right-radius: 30%;
+      margin-top: -7px;
+      margin-left: -3px;
+    }
+
+
+    #radio1:checked ~ aside .card {
+    background-image: url(Captura\ de\ tela\ 2025-08-08\ 133742.png);
+    animation: opacity-change 1s ease;
+    }
+
+    #radio2:checked ~ aside .card {
+      background-image: url(Captura\ de\ tela\ 2025-08-08\ 133808.png);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      animation: opacity-change 1s ease;
+    }
+
+    #radio1:checked ~ aside #p1{
+   display: inline-block;
+           margin-top: 50px;
+   max-width: 20px;
+   color: rgb(71, 65, 65);
+   text-shadow: 1px 1px 1px blac;
+  
+    }
+
+    #radio2:checked ~ aside #p2{
+        display: inline-block;
+                margin-top: 50px;
+   max-width: 20px;
+   color: rgb(71, 65, 65);
+   text-shadow: 1px 1px 1px blac;
+    }
+
+    #radio3:checked ~ aside #p3{
+        display: inline-block;
+                margin-top: 50px;
+   max-width: 20px;
+   color: rgb(71, 65, 65);
+   text-shadow: 1px 1px 1px blac;
+    }
+
+    aside{
+        perspective: 900px;
+        margin-top: -10%;
+        margin-left: -120%;
+        height: 560px;
+        border: 1px solid rgb(158, 155, 155);
+        width: 290px;
+        padding: 70px;
+        border-radius: 20%;
+      background-position: 100% 50%;
+        box-shadow: 10px 10px 280px 30px;
+        animation: back-alternate 2s ease-in-out alternate infinite ;
+        transition: background 1s ease;
+
+    }
+    #radio3:checked ~ aside .card {
+      background-image: url(Captura\ de\ tela\ 2025-08-08\ 133821.png);
+        background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      animation: opacity-change 1s ease;
+    }
+
+    #p2{
+        margin-top:-32px;
+        display: none;
+           margin-top: 50px;
+   max-width: 20px;
+   color: rgb(71, 65, 65);
+   text-shadow: 1px 1px 1px blac;
+    }
+
+    #p3{
+        margin-top: -32px;
+        display: none;
+           margin-top: 50px;
+   max-width: 20px;
+   color: rgb(71, 65, 65);
+   text-shadow: 1px 1px 1px blac;
+    }
+
+    #p1{
+      display: none;
+         margin-top: 50px;
+   max-width: 20px;
+   color: rgb(71, 65, 65);
+   text-shadow: 1px 1px 1px blac;
+    }
+    
+    @keyframes back-alternate{
+        0%{
+              background-image: linear-gradient(to right,rgba(146, 136, 136, 0.705),rgba(128, 128, 128, 0.685),#fffefe36,rgba(255, 247, 247, 0.788),rgba(255, 249, 249, 0.349),rgba(255, 255, 255, 0.527),rgba(58, 56, 56, 0.685));
+        }
+        20%{
+              background-image: linear-gradient(to right,rgba(78, 74, 74, 0.705),rgba(128, 128, 128, 0.685),#fffefe36,rgba(255, 247, 247, 0.788),rgba(255, 249, 249, 0.349),rgba(255, 255, 255, 0.527),rgba(58, 56, 56, 0.685));
+        }
+        30%{
+            background-color: rgba(78, 76, 76, 0.589);
+        }
+        40%{
+              background-image: linear-gradient(to right,rgba(78, 74, 74, 0.705),rgba(128, 128, 128, 0.685),#fffefe36,rgba(255, 247, 247, 0.788),rgba(255, 249, 249, 0.349),rgba(255, 255, 255, 0.527),rgba(58, 56, 56, 0.685));
+        }
+       
+        50%{
+              background-image: linear-gradient(to right,rgba(146, 136, 136, 0.705),rgba(128, 128, 128, 0.685),#fffefe36,rgba(255, 247, 247, 0.788),rgba(255, 249, 249, 0.349),rgba(255, 255, 255, 0.527),rgba(58, 56, 56, 0.685));
+        }
+        
+        100%{
+              background-image: linear-gradient(to right,rgba(146, 136, 136, 0.705),rgba(128, 128, 128, 0.685),#fffefe36,rgba(255, 247, 247, 0.788),rgba(255, 249, 249, 0.349),rgba(255, 255, 255, 0.527),rgba(58, 56, 56, 0.685));
+        }
+    }
+
+    @keyframes opacity-change{
+        0%{
+            filter: blur(3px);
+        }
+        20%{
+            filter: blur(2px)
+        }
+        50%{
+            filter: blur(1px);
+        }
+        60%{
+            filter: none;
+        }
+        100%{
+            filter: brightness(3px);
+        }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="input-container">
+    <input type="radio" id="radio1" name="seletor">
+    <input type="radio" id="radio2" name="seletor">
+    <input type="radio" id="radio3" name="seletor">
+ 
+    <aside>
+    <div class="card"></div>
+    <p id="p1">wwewewewewewewewewewewewewewe</p>
+    <p id="p2">ffffffffffffffffffffffffffffffffffffffffffffffffffff</p>
+    <p id="p3">ffffffffffffffffffffffffffffffffffffffffffffffffffff</p>
+      </div>
+</aside>
+
+</body>
+</html>
